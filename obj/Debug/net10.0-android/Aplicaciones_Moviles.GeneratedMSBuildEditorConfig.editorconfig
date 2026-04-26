@@ -20,13 +20,13 @@ build_property.PlatformNeutralAssembly =
 build_property.EnforceExtendedAnalyzerRules = 
 build_property._SupportedPlatformList = Linux,macOS,Windows
 build_property.RootNamespace = Aplicaciones_Moviles
-build_property.ProjectDir = C:\Users\produ\Documents\GitHub\Aplicaciones_Moviles\
+build_property.ProjectDir = C:\Users\DANTE\OneDrive\Documentos\GitHub\Aplicaciones_Moviles\
 build_property.EnableComHosting = 
 build_property.EnableGeneratedComInterfaceComImportInterop = 
 build_property.EffectiveAnalysisLevelStyle = 10.0
 build_property.EnableCodeStyleSeverity = 
 
-[C:/Users/produ/Documents/GitHub/Aplicaciones_Moviles/App.xaml]
+[C:/Users/DANTE/OneDrive/Documentos/GitHub/Aplicaciones_Moviles/App.xaml]
 build_metadata.AdditionalFiles.GenKind = Xaml
 build_metadata.AdditionalFiles.ManifestResourceName = Aplicaciones_Moviles.App.xaml
 build_metadata.AdditionalFiles.TargetPath = App.xaml
@@ -36,7 +36,7 @@ build_metadata.AdditionalFiles.NoWarn =
 build_metadata.AdditionalFiles.EnableDiagnostics = 
 build_metadata.AdditionalFiles.LineInfo = 
 
-[C:/Users/produ/Documents/GitHub/Aplicaciones_Moviles/AppShell.xaml]
+[C:/Users/DANTE/OneDrive/Documentos/GitHub/Aplicaciones_Moviles/AppShell.xaml]
 build_metadata.AdditionalFiles.GenKind = Xaml
 build_metadata.AdditionalFiles.ManifestResourceName = Aplicaciones_Moviles.AppShell.xaml
 build_metadata.AdditionalFiles.TargetPath = AppShell.xaml
@@ -46,7 +46,7 @@ build_metadata.AdditionalFiles.NoWarn =
 build_metadata.AdditionalFiles.EnableDiagnostics = 
 build_metadata.AdditionalFiles.LineInfo = 
 
-[C:/Users/produ/Documents/GitHub/Aplicaciones_Moviles/MainPage.xaml]
+[C:/Users/DANTE/OneDrive/Documentos/GitHub/Aplicaciones_Moviles/MainPage.xaml]
 build_metadata.AdditionalFiles.GenKind = Xaml
 build_metadata.AdditionalFiles.ManifestResourceName = Aplicaciones_Moviles.MainPage.xaml
 build_metadata.AdditionalFiles.TargetPath = MainPage.xaml
@@ -56,7 +56,7 @@ build_metadata.AdditionalFiles.NoWarn =
 build_metadata.AdditionalFiles.EnableDiagnostics = 
 build_metadata.AdditionalFiles.LineInfo = 
 
-[C:/Users/produ/Documents/GitHub/Aplicaciones_Moviles/Resources/Styles/Colors.xaml]
+[C:/Users/DANTE/OneDrive/Documentos/GitHub/Aplicaciones_Moviles/Resources/Styles/Colors.xaml]
 build_metadata.AdditionalFiles.GenKind = Xaml
 build_metadata.AdditionalFiles.ManifestResourceName = Aplicaciones_Moviles.Resources.Styles.Colors.xaml
 build_metadata.AdditionalFiles.TargetPath = Resources\Styles\Colors.xaml
@@ -66,7 +66,7 @@ build_metadata.AdditionalFiles.NoWarn =
 build_metadata.AdditionalFiles.EnableDiagnostics = 
 build_metadata.AdditionalFiles.LineInfo = 
 
-[C:/Users/produ/Documents/GitHub/Aplicaciones_Moviles/Resources/Styles/Styles.xaml]
+[C:/Users/DANTE/OneDrive/Documentos/GitHub/Aplicaciones_Moviles/Resources/Styles/Styles.xaml]
 build_metadata.AdditionalFiles.GenKind = Xaml
 build_metadata.AdditionalFiles.ManifestResourceName = Aplicaciones_Moviles.Resources.Styles.Styles.xaml
 build_metadata.AdditionalFiles.TargetPath = Resources\Styles\Styles.xaml

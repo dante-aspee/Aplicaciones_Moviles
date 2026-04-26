@@ -1,0 +1,10 @@
+<api type="debug" assembly-name="Aplicaciones_Moviles" mvid="712e9285ba2e4fa4bf2c169d3b5bbafe">
+  <java-to-managed>
+    <entry java-name="crc6440d07c0bb6915363/MainActivity" managed-name="Aplicaciones_Moviles.MainActivity, Aplicaciones_Moviles" managed-type-token-id="33554441" />
+    <entry java-name="crc6440d07c0bb6915363/MainApplication" managed-name="Aplicaciones_Moviles.MainApplication, Aplicaciones_Moviles" managed-type-token-id="33554442" />
+  </java-to-managed>
+  <managed-to-java>
+    <entry java-name="crc6440d07c0bb6915363/MainActivity" managed-name="Aplicaciones_Moviles.MainActivity, Aplicaciones_Moviles" managed-type-token-id="33554441" />
+    <entry java-name="crc6440d07c0bb6915363/MainApplication" managed-name="Aplicaciones_Moviles.MainApplication, Aplicaciones_Moviles" managed-type-token-id="33554442" />
+  </managed-to-java>
+</api>

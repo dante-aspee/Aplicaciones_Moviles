@@ -1,0 +1,15 @@
+<api>
+  <jcw-types>
+    <type name="MainActivity" package="crc6440d07c0bb6915363" application_java_class="android.app.Application" mono_runtime_initialization="mono.MonoPackageManager.LoadApplication (context);" extends_type="crc6488302ad6e9e4df1a.MauiAppCompatActivity" partial_assembly_qualified_name="Aplicaciones_Moviles.MainActivity, Aplicaciones_Moviles">
+      <constructors>
+        <constructor name="MainActivity" method="n_.ctor:()V:" jni_signature="()V" managed_parameters="" retval="void" is_dynamically_registered="True" />
+        <constructor name="MainActivity" method="n_.ctor:(I)V:" jni_signature="(I)V" managed_parameters="System.Int32, System.Private.CoreLib" params="int p0" retval="void" is_dynamically_registered="True" super_call="p0" activate_call="p0" />
+      </constructors>
+    </type>
+    <type name="MainApplication" package="crc6440d07c0bb6915363" application_java_class="android.app.Application" mono_runtime_initialization="mono.MonoPackageManager.LoadApplication (context);" extends_type="crc6488302ad6e9e4df1a.MauiApplication" is_application="True" partial_assembly_qualified_name="Aplicaciones_Moviles.MainApplication, Aplicaciones_Moviles" application_constructor="MainApplication" />
+  </jcw-types>
+  <acw-types partial-assembly-name="Aplicaciones_Moviles" module-name="Aplicaciones_Moviles.dll">
+    <type assembly-qualified-name="Aplicaciones_Moviles.MainActivity, Aplicaciones_Moviles, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" compat-jni-name="aplicaciones_moviles.MainActivity" java-key="crc6440d07c0bb6915363.MainActivity" managed-key="Aplicaciones_Moviles.MainActivity" partial-assembly-qualified-name="Aplicaciones_Moviles.MainActivity, Aplicaciones_Moviles" />
+    <type assembly-qualified-name="Aplicaciones_Moviles.MainApplication, Aplicaciones_Moviles, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" compat-jni-name="aplicaciones_moviles.MainApplication" java-key="crc6440d07c0bb6915363.MainApplication" managed-key="Aplicaciones_Moviles.MainApplication" partial-assembly-qualified-name="Aplicaciones_Moviles.MainApplication, Aplicaciones_Moviles" />
+  </acw-types>
+</api>

@@ -7,7 +7,6 @@
     Title="Aplicaciones_Moviles">
 
     <ShellContent
-        Title="Home"
         ContentTemplate="{DataTemplate local:MainPage}"
         Route="MainPage" />
 

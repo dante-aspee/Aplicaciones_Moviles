@@ -1,8 +1,13 @@
 {
   "profiles": {
-    "Windows Machine": {
+    "Android": {
       "commandName": "Project",
-      "nativeDebugging": false
+      "launchBrowser": false,
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      },
+      "applicationUrl": "",
+      "dotnetRunMessages": true
     }
   }
 }

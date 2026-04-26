@@ -1,0 +1,13 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Run Android",
+      "type": "maui",
+      "request": "launch",
+      "preLaunchTask": "maui: Build",
+      "framework": "net10.0-android",
+      "androidEmulatorId": "Medium_Phone"
+    }
+  ]
+}

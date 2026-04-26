@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Aplicaciones_Moviles")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0+316e37f36f40902c0130d5da21e8f94c5a6242c6")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0+6d88c03341afefb6b56656359b5c76a52c0d7a0f")]
 [assembly: System.Reflection.AssemblyProductAttribute("Aplicaciones_Moviles")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Aplicaciones_Moviles")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
